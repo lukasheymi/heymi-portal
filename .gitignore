@@ -1,0 +1,5 @@
+private/data/
+private/*.txt
+private/config.php
+private/*.json
+backup-*/
